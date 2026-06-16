@@ -1,4 +1,5 @@
 import { useState } from "react"
+import Child from "./Child"
 
 const UseStateHook=()=>{
     // top level
@@ -7,6 +8,8 @@ const UseStateHook=()=>{
     const updateCount=()=>{
         setCount(count+1)
     }
+    console.log("parent component");
+    
 
     // const data=useState()
     // const nestedFun=()=>{
@@ -16,7 +19,8 @@ const UseStateHook=()=>{
         <div>
             <h1>UseStateHook</h1>
             <h1>{count} </h1>
-            <button onClick={updateCount}>Update</button>
+            <Child/>
+            <button onClick={updateCount}>Update</button> 
         </div>
     )
 }
